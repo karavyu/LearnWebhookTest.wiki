@@ -1,1 +1,1 @@
-This is a new Wiki!
+Wiki is updated
